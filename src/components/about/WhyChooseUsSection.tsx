@@ -22,12 +22,12 @@ const reasons = [
 
 export function WhyChooseUsSection() {
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-16 md:py-20 lg:py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
       
       <div className="container mx-auto px-4 relative">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -38,10 +38,10 @@ export function WhyChooseUsSection() {
             <span className="text-primary font-semibold text-sm tracking-wider uppercase mb-4 block">
               Why CubeAI
             </span>
-            <h2 className="text-3xl lg:text-5xl font-display font-bold mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold mb-4 sm:mb-6">
               Why Choose Our <span className="text-gradient">AI Agents</span>
             </h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8">
+            <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-6 sm:mb-8">
               We combine cutting-edge artificial intelligence and machine learning with deep industry 
               expertise to deliver transformative solutions for modern businesses.
             </p>

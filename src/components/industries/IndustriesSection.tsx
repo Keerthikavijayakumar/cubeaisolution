@@ -39,7 +39,7 @@ const industries = [
 
 export function IndustriesSection() {
   return (
-    <section className="py-24 bg-card/50 relative overflow-hidden">
+    <section className="py-16 md:py-20 lg:py-24 bg-card/50 relative overflow-hidden">
       {/* Background Gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background pointer-events-none" />
       
@@ -50,15 +50,15 @@ export function IndustriesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center max-w-3xl mx-auto mb-16"
+          className="text-center max-w-3xl mx-auto mb-12 sm:mb-16"
         >
           <span className="text-primary font-semibold text-sm tracking-wider uppercase mb-4 block">
             Industries We Serve
           </span>
-          <h2 className="text-3xl lg:text-5xl font-display font-bold mb-6">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold mb-4 sm:mb-6">
             AI Solutions for <span className="text-gradient">Key Industries</span>
           </h2>
-          <p className="text-muted-foreground text-lg leading-relaxed">
+          <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
             Transforming businesses across diverse industries with tailored artificial intelligence, 
             machine learning, and data analytics solutions for maximum impact.
           </p>

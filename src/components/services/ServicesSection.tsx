@@ -58,7 +58,7 @@ const services = [
 
 export function ServicesSection() {
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-16 md:py-20 lg:py-24 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-grid opacity-20" />
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gradient-radial from-primary/10 to-transparent rounded-full blur-3xl" />
@@ -70,15 +70,15 @@ export function ServicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center max-w-3xl mx-auto mb-16"
+          className="text-center max-w-3xl mx-auto mb-12 sm:mb-16"
         >
           <span className="text-primary font-semibold text-sm tracking-wider uppercase mb-4 block">
             Our Services
           </span>
-          <h2 className="text-3xl lg:text-5xl font-display font-bold mb-6">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold mb-4 sm:mb-6">
             Explore Our <span className="text-gradient">AI-Powered Solutions</span>
           </h2>
-          <p className="text-muted-foreground text-lg leading-relaxed">
+          <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
             Discover our comprehensive range of AI-driven solutions, including machine learning, 
             data analytics, cybersecurity, and IoT, designed to transform your business operations.
           </p>

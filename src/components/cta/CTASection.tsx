@@ -21,7 +21,7 @@ export function CTASection({
   secondaryLink = "/services",
 }: CTASectionProps) {
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-16 md:py-20 lg:py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-r from-primary/20 via-secondary/10 to-primary/20" />
       <div className="absolute inset-0 bg-grid opacity-30" />
@@ -61,16 +61,16 @@ export function CTASection({
           className="max-w-3xl mx-auto text-center"
         >
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6 sm:mb-8">
             <Sparkles className="w-4 h-4 text-primary" />
             <span className="text-sm font-medium text-primary">Let's Build Together</span>
           </div>
           
-          <h2 className="text-3xl lg:text-5xl font-display font-bold mb-6">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold mb-4 sm:mb-6">
             {title}
           </h2>
           
-          <p className="text-muted-foreground text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-base sm:text-lg leading-relaxed mb-8 sm:mb-10 max-w-2xl mx-auto">
             {description}
           </p>
           

@@ -17,14 +17,14 @@ export function HeroSection() {
       {/* Hero Gradient Overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background pointer-events-none" />
       
-      <div className="container mx-auto px-4 relative z-10 py-20">
+      <div className="container mx-auto px-4 relative z-10 py-16 sm:py-20">
         <div className="max-w-4xl">
           {/* Badge */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-6 sm:mb-8"
           >
             <Sparkles className="w-4 h-4 text-primary" />
             <span className="text-sm font-medium text-primary">Next-Gen AI Solutions</span>
@@ -35,7 +35,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-7xl font-display font-bold leading-tight mb-6"
+            className="text-3xl sm:text-5xl lg:text-7xl font-display font-bold leading-tight mb-4 sm:mb-6"
           >
             Empowering Businesses with{" "}
             <span className="text-gradient-hero">Intelligent AI</span>
@@ -46,7 +46,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-xl sm:text-2xl lg:text-3xl text-muted-foreground font-light mb-6"
+            className="text-lg sm:text-2xl lg:text-3xl text-muted-foreground font-light mb-4 sm:mb-6"
           >
             Advanced AI Solutions for Digital Transformation
           </motion.h2>
@@ -56,7 +56,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="text-lg text-muted-foreground max-w-2xl mb-10 leading-relaxed"
+            className="text-base sm:text-lg text-muted-foreground max-w-2xl mb-8 sm:mb-10 leading-relaxed"
           >
             We design and deliver next-generation AI solutions, from intelligent business applications 
             to enterprise-grade intelligent automation ecosystems, crafted to streamline processes, 
@@ -68,7 +68,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-wrap gap-4 mb-16"
+            className="flex flex-wrap gap-3 sm:gap-4 mb-10 sm:mb-16"
           >
             <Link to="/services">
               <Button variant="hero" size="xl" className="group">
